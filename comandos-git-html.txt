@@ -1,0 +1,61 @@
+CURSO DO GIT - DO ZERO AO AVANÇADO    
+
+  1. Comandos básicos do GIT
+
+  git init - iniciar um repositório
+git status - verificar o estado dos arquivos
+git add . - adicionar todos os arquivos
+git commit - regitrar afirmações
+git push - enviar alterações ao GitHub
+git pull - baixar atualizações
+git clone - clonar um repositório
+git log - ver o histórico
+
+2. TAGS MAIS IMPORTANTES DO HTML
+
+h1 - título principal
+h2 - subtítulo
+h3 - título menor
+p - criar parágrafo
+br - pular linha
+b - deixar em negrito
+i - deixar em itálico
+u - sublinhado
+  hr - criar uma linha horizontal
+img - adicionar imagem
+a - criar link
+
+Ctrl + c - copiar.
+  Ctrl + v - colar.
+  Ctrl + z - desfazer.
+  Ctrl + s - salvar.
+  Ctrl + a - selecionar tudo.
+Ctrl + x - recortar
+  Ctrl + shift + z - refazer (em muitos programas).
+
+  TECLAS ESPECIAS
+  shift - fazer letras maiúsculas e acessar símbolos.
+  caps lock - ativar letras maiúsculas.
+  fn - ativar funções secundárias do teclado
+esc - cancelar ou sair de uma operação.
+
+TECLAS DE EDICÃO
+enter - pular linha.
+backspace - apagar o caractere seguinte.
+space - dar espaço.
+tab - criar uma tabulação.
+
+
+
+
+
+
+
+
+
+  
+
+
+
+  
+  
