@@ -1,5 +1,14 @@
 body {
-background-color: lighblue;
+margin: 0;
+padding: 0;
+backgroud:
+  repeating-linear-gradient(
+    90deg,
+    black 0px,
+    black 50px,
+    green 50px,
+    green 100x
+    );
 }
 
 h1 {
@@ -19,18 +28,7 @@ p {
   font-weight: bold;
   font-size: 18px;
   @media (max-width: 600px) {
-     body {
-        margin: 0;
-        padding: 10px;
-       backgroud:
-       repeating-linear-gradient(
-         90deg,
-         black 0px,
-         black 50px,
-         green 50px,
-         green 100px
-     );
-}
+     
 h1 {
   color: red;
   text-shadow: 0 0 10px red;
