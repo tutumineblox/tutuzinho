@@ -25,9 +25,12 @@ p {
   
      
 h1 {
-  color: red;
-  text-shadow: 0 0 10px red;
+  color: white;
+  text-shadow: 2px 0 10px white;
 
 }
 }  
   
+h2, h3 {
+  color: white;
+}
